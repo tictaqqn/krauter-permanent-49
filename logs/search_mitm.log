@@ -1,0 +1,7 @@
+n=49 e=44 target sum +-2  candidates=32768 (of 32768)  |y| best 4.69e+16  K-th 9.65e+16  median 7.11e+16 (x 1)
+formula: expected hits reach 1 after 117 tries, 2 after 239, 3 after 363; over all 32768 listed candidates 208
+HIT n=49 per=17592186044416 (2^44) candidate=60 time=3.9
+all-divisible-by-3 candidates=0
+tries=64 (start 0) parity-dead=0 near-pairs=1 expected-hits-by-formula=0.5563 time=4.0s (0.249 s/try/thread) HIT
+SEARCH n=49 d=16 s=16 tries=64 predicted=0.5563 hit=1 next=64
+SEARCHEND rc=0 11:58:28

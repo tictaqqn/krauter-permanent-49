@@ -1,0 +1,5 @@
+Cross-check of the pass over the 48 x 48 core (per(M) and the 16 x 48 single-row cofactor sums, modulo 2^128).
+A: kernel 3 of search/kb.cpp (bitset prefilter, prime-exponent products, AVX-512) - the run that produced the matrix (22 Dec 2026).
+B: kernel 1 of search/kb.cpp (plain byte compare, products of odd parts and inverses; KB_V1=1) - full rerun on 23 Dec 2026.
+chunks 256 256 per(M) equal True cofactors equal True entries 768
+The independent verifier (verify/) recomputes the same integers by its own code; see logs/verify_bordered.A49.log.

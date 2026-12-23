@@ -1,0 +1,6 @@
+verify/verify_bordered
+verify/ref_perm
+kb
+run/
+logs/verify_rerun.log
+__pycache__/

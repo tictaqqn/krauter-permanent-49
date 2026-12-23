@@ -1,0 +1,11 @@
+{
+  "problem": "Kräuter's minimum positive permanent of a sign matrix (Minc's Conjecture 36; OpenProblemsInNLA AC-11)",
+  "order": 49,
+  "exponent": 44,
+  "permanent": "17592186044416",
+  "matrix_file": "data/A49.txt",
+  "matrix_sha256": "1c6f7b6005ae83f58944169669cc431b8e6d989c3c657bb71927443559e32e9f",
+  "found_utc": "2026-12-22T11:58Z",
+  "verified_by": ["verify/verify_bordered.cpp (independent implementation, residues modulo 2^64 and three 61-bit primes)"],
+  "literature_priority": "not established"
+}
